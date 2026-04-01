@@ -1,0 +1,31 @@
+﻿<Window x:Class="CurrencyApp.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CurrencyApp"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="495" Width="830">
+    <DockPanel>
+
+        <StackPanel Orientation="Horizontal" DockPanel.Dock="Top" Background="LightGray" VerticalAlignment="Center">
+            <Button Content="Главная" Click="GoHome" Margin="5"/>
+            <Button Content="Добавить валюту" Click="GoAdd" Margin="5"/>
+
+            <!--<TextBlock Text="Хранилище:" VerticalAlignment="Center" Margin="10,0,5,0"/>
+            <ComboBox ItemsSource="{Binding StorageTypes}"
+              SelectedItem="{Binding SelectedStorage}"
+              Width="150"
+              VerticalAlignment="Center"
+              Margin="0,0,10,0"/>
+
+            <Button Content="Загрузить"
+            Command="{Binding LoadCommand}"
+            VerticalAlignment="Center"
+            Margin="0,0,10,0"/>-->
+        </StackPanel>
+
+        <Frame x:Name="MainFrame"/>
+
+    </DockPanel>
+</Window>
